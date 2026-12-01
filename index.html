@@ -109,12 +109,13 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 /* ---------- hero ---------- */
 /* PC：本文｜袋｜縦書きの見出し（右から読む）。スマホ：袋と見出しを横に並べ、下に本文 */
-.hero{position:relative;padding:56px 0 88px;overflow:hidden}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr) auto;grid-template-areas:"body visual head";column-gap:40px;align-items:center}
-.hero-head{grid-area:head;align-self:center}
+/* 縦書き見出しの列は幅を明示する（Safari は縦書きの auto 列幅を 0 と見なし、見出しがはみ出すため）。2行×行高1.5＝文字サイズの3倍 */
+.hero{--h1:clamp(44px,6vw,80px);position:relative;padding:56px 0 88px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr) calc(var(--h1) * 3.1);grid-template-areas:"body visual head";column-gap:40px;align-items:center}
+.hero-head{grid-area:head;align-self:center;width:calc(var(--h1) * 3.1)}
 .hero-body{grid-area:body;align-self:center;min-width:0}
 .hero-visual{grid-area:visual}
-.hero h1{writing-mode:vertical-rl;margin:0;font-size:clamp(44px,6vw,80px);line-height:1.5;font-weight:800;letter-spacing:.14em}
+.hero h1{writing-mode:vertical-rl;-webkit-writing-mode:vertical-rl;white-space:nowrap;margin:0 0 0 auto;font-size:var(--h1);line-height:1.5;font-weight:800;letter-spacing:.14em}
 .hero h1 .accent{color:var(--sun)}
 .hero-lead{font-size:17px;color:var(--ink-soft);max-width:520px}
 .hero-stats{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:540px}
@@ -126,6 +127,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .hero-stats li:first-child .v{color:var(--sun)}
 .hero-stats li:nth-child(2) .v{color:var(--moss)}
 .hero-stats .tbd{margin:6px 0 0}
+.hero-stats .nw{white-space:nowrap}
+/* 3列レイアウトの狭い幅（スマホ横向き・小さめのタブレット）では数値を少し小さく */
+@media (min-width:861px) and (max-width:1100px){.hero-stats li{padding:10px 6px 8px}.hero-stats .v{font-size:18px}.hero-stats .v.long{font-size:16px}.hero-stats .v small{font-size:11px}.hero-stats .k{font-size:11px;letter-spacing:0}}
 .hero-cta{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
 .hero-body .note{margin-top:14px}
 .hero-visual{position:relative;aspect-ratio:2/3;width:100%;max-width:440px;justify-self:center}
@@ -133,9 +137,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .hv-pack img{display:block;width:100%;height:auto}
 .hv-caption{position:absolute;bottom:-4px;left:0;right:0;text-align:center;font-size:11px;color:var(--muted)}
 @media (max-width:860px){
-  .hero{padding:28px 0 64px}
-  .hero-grid{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"visual head" "body body";column-gap:12px;row-gap:20px}
-  .hero h1{font-size:clamp(36px,11vw,50px)}
+  .hero{--h1:clamp(36px,11vw,50px);padding:28px 0 64px}
+  .hero-grid{grid-template-columns:minmax(0,1fr) calc(var(--h1) * 3.1);grid-template-areas:"visual head" "body body";column-gap:12px;row-gap:20px}
   .hero-visual{aspect-ratio:3/5;max-width:none}
   .hv-pack{width:68%;left:14%;top:2%}
   .hv-caption{font-size:10px}
@@ -512,8 +515,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
       <p class="hero-lead">ビタミンDと食物繊維は、ふだんの食事で足りなくなりがちな栄養素。富士山麓で育てた最高級きくらげ「富士ヶ嶺」は、その両方をたっぷりふくむ食材です。ぎゅっと凝縮したジェルなら、いつもの味噌汁やお茶に混ぜるだけ。毎朝ひと包で、足りない栄養をこつこつ積み重ねられる、いちばんやさしいベジファーストです。</p>
       <ul class="hero-stats">
         <li><span class="k">ビタミンD</span><span class="v">約2<small>日分</small></span><span class="tbd">要確認</span></li>
-        <li><span class="k">食物繊維</span><span class="v long">サラダ<small>1食分</small></span><span class="tbd">要確認</span></li>
-        <li><span class="k">富士山麓</span><span class="v long">農薬不使用</span><span class="k">国産きくらげ</span></li>
+        <li><span class="k">食物繊維</span><span class="v long"><span class="nw">サラダ</span><small class="nw">1食分</small></span><span class="tbd">要確認</span></li>
+        <li><span class="k">富士山麓</span><span class="v long"><span class="nw">農薬</span><span class="nw">不使用</span></span><span class="k">国産きくらげ</span></li>
       </ul>
       <div class="hero-cta">
         <a class="btn btn-primary" href="#plans">定期便ではじめる <span class="arrow">→</span></a>

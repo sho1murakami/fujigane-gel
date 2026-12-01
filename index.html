@@ -1,0 +1,1166 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="description" content="富士山麓で育てたきくらげ「富士ヶ嶺」を凝縮したジェル。毎朝ひと包のベジファースト。（関係者確認用のデモページ）">
+<meta property="og:title" content="富士ヶ嶺 ジェルタイプ">
+<meta property="og:description" content="富士山麓で育てたきくらげ「富士ヶ嶺」を凝縮したジェル。毎朝ひと包のベジファースト。（関係者確認用のデモページ）">
+<title>富士ヶ嶺 ジェルタイプ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Layout: 縦スクロールのLP。帯ごとに背景を切り替え、内側の .container が安全領域込みのガターを持つ。ブランドの和紙色×赤丸で統一した単一のライトテーマ */
+:root{
+  color-scheme:light;
+  --paper:#F7F4EE;
+  --paper-2:#EFE9DE;
+  --white:#FFFFFF;
+  --ink:#1F2A2C;
+  --ink-soft:#46524F;
+  --muted:#7A8381;
+  --line:#DCD4C6;
+  --sun:#D2302A;
+  --sun-deep:#B0231E;
+  --sun-soft:#F7E3DF;
+  --moss:#5B7A45;
+  --moss-soft:#E6EDDD;
+  --kikurage:#2A201E;
+  --mist:#DCE5E8;
+  --serif:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(31,42,44,.08);
+  --header-h:64px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.9;letter-spacing:.02em;line-break:strict;word-break:auto-phrase;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:700;margin:0;text-wrap:balance;letter-spacing:.04em}
+p{margin:0}
+.container{width:100%;max-width:1120px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.narrow{max-width:820px}
+.sp{display:none}
+@media (max-width:640px){.sp{display:inline}.pc{display:none}}
+section{scroll-margin-top:calc(var(--header-h) + 8px)}
+
+/* ---------- placeholder markers ---------- */
+.tbd{display:inline-block;font-family:var(--sans);font-size:10px;font-weight:700;line-height:1.5;letter-spacing:.05em;padding:0 6px;margin-left:6px;border:1px dashed #B9A889;border-radius:4px;color:#8A7957;background:#FFF9EC;vertical-align:middle;white-space:nowrap}
+.on-dark .tbd{background:transparent;color:#E8D7B5;border-color:#9C8A68}
+
+/* ---------- announcement & header ---------- */
+.announce{background:var(--ink);color:#fff;font-size:13px;text-align:center;padding-block:8px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));line-height:1.6}
+.announce strong{color:#FFD9D2;font-weight:700}
+.announce.is-qr{background:var(--sun)}
+.announce.is-qr strong{color:#fff}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:45;background:var(--paper)}
+.site-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:rgba(247,244,238,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
+.site-header.scrolled{border-color:var(--line);box-shadow:0 2px 12px rgba(31,42,44,.05)}
+.header-inner{height:var(--header-h);display:flex;align-items:center;gap:24px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0}
+.brand-sun{width:22px;height:22px;border-radius:50%;background:var(--sun);flex-shrink:0}
+.brand-text{display:flex;flex-direction:column;line-height:1.1}
+.brand-name{font-family:var(--serif);font-weight:800;font-size:21px;letter-spacing:.1em;white-space:nowrap}
+.brand-name .bn-type{font-size:.72em;letter-spacing:.06em;margin-left:.4em}
+.brand-sub{font-size:10px;font-weight:700;letter-spacing:.2em;color:var(--muted);margin-bottom:3px;white-space:nowrap}
+.gnav{display:flex;gap:22px;margin-left:auto;font-size:14px;font-weight:500}
+.gnav a{text-decoration:none;color:var(--ink-soft);padding:6px 0;border-bottom:1px solid transparent;white-space:nowrap}
+.gnav a:hover{color:var(--ink);border-color:var(--ink)}
+.header-actions{display:flex;align-items:center;gap:10px}
+.cart-btn{position:relative;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--white);display:grid;place-items:center;cursor:pointer}
+.cart-btn:hover{border-color:var(--ink)}
+.cart-count{position:absolute;top:-4px;right:-4px;min-width:20px;height:20px;border-radius:10px;padding:0 6px;background:var(--sun);color:#fff;font-size:11px;font-weight:700;line-height:20px;text-align:center;transform:scale(0);transition:transform .2s}
+.cart-count.has{transform:scale(1)}
+@media (max-width:640px){.brand-name{font-size:18px}.brand-sub{font-size:9px}}
+@media (max-width:420px){.header-inner{gap:10px}.brand{gap:8px}.brand-sun{width:16px;height:16px}.header-buy{padding:0 16px}.header-actions{gap:8px}}
+@media (max-width:370px){.brand-sun{display:none}.brand-name{font-size:17px}}
+@media (max-width:350px){.header-actions .header-buy{display:none}}
+@media (max-width:1180px){.gnav{gap:16px;font-size:13px}}
+@media (max-width:1000px){.gnav{display:none}.header-actions{margin-left:auto}}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 28px;border-radius:999px;font-weight:700;font-size:16px;letter-spacing:.06em;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:background .2s,transform .15s,box-shadow .2s,color .2s,border-color .2s;white-space:nowrap}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--sun);color:#fff;box-shadow:0 8px 20px rgba(210,48,42,.25)}
+.btn-primary:hover{background:var(--sun-deep)}
+.btn-ghost{background:transparent;border-color:var(--ink);color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:#fff}
+.btn-sm{min-height:40px;padding:0 16px;font-size:13px}
+.btn-block{width:100%;white-space:normal;text-align:center;line-height:1.4;padding:10px 20px}
+.btn .arrow{transition:transform .2s}
+.btn:hover .arrow{transform:translateX(3px)}
+
+/* ---------- section basics ---------- */
+.section{padding:96px 0}
+@media (max-width:640px){.section{padding:68px 0}}
+.eyebrow-en{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.24em;color:var(--sun);text-transform:uppercase;margin-bottom:14px}
+.eyebrow-en::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.sec-title{font-size:clamp(26px,4.2vw,40px);line-height:1.5}
+.sec-lead{margin-top:18px;color:var(--ink-soft);font-size:16px;max-width:640px}
+.center{text-align:center}
+.center .sec-lead{margin-left:auto;margin-right:auto}
+.note{font-size:12px;color:var(--muted);line-height:1.7}
+
+/* ---------- hero ---------- */
+/* PC：本文｜袋｜縦書きの見出し（右から読む）。スマホ：袋と見出しを横に並べ、下に本文 */
+.hero{position:relative;padding:56px 0 88px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr) auto;grid-template-areas:"body visual head";column-gap:40px;align-items:center}
+.hero-head{grid-area:head;align-self:center}
+.hero-body{grid-area:body;align-self:center;min-width:0}
+.hero-visual{grid-area:visual}
+.hero h1{writing-mode:vertical-rl;margin:0;font-size:clamp(44px,6vw,80px);line-height:1.5;font-weight:800;letter-spacing:.14em}
+.hero h1 .accent{color:var(--sun)}
+.hero-lead{font-size:17px;color:var(--ink-soft);max-width:520px}
+.hero-stats{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:540px}
+.hero-stats li{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:12px 12px 10px;text-align:center;line-height:1.35}
+.hero-stats .k{display:block;font-size:12px;color:var(--muted);font-weight:500}
+.hero-stats .v{display:block;margin-top:4px;font-family:var(--serif);font-weight:800;font-size:22px;color:var(--ink)}
+.hero-stats .v small{font-size:13px}
+.hero-stats .v.long{font-size:clamp(16px,4.4vw,20px)}
+.hero-stats li:first-child .v{color:var(--sun)}
+.hero-stats li:nth-child(2) .v{color:var(--moss)}
+.hero-stats .tbd{margin:6px 0 0}
+.hero-cta{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+.hero-body .note{margin-top:14px}
+.hero-visual{position:relative;aspect-ratio:2/3;width:100%;max-width:440px;justify-self:center}
+.hv-pack{position:absolute;width:56%;left:24%;top:3%;transform:rotate(9deg);filter:drop-shadow(0 22px 26px rgba(31,42,44,.22))}
+.hv-pack img{display:block;width:100%;height:auto}
+.hv-caption{position:absolute;bottom:-4px;left:0;right:0;text-align:center;font-size:11px;color:var(--muted)}
+@media (max-width:860px){
+  .hero{padding:28px 0 64px}
+  .hero-grid{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"visual head" "body body";column-gap:12px;row-gap:20px}
+  .hero h1{font-size:clamp(36px,11vw,50px)}
+  .hero-visual{aspect-ratio:3/5;max-width:none}
+  .hv-pack{width:68%;left:14%;top:2%}
+  .hv-caption{font-size:10px}
+  .hero-lead{font-size:16px}
+}
+@media (max-width:420px){
+  .hero-stats{gap:6px}
+  .hero-stats li{padding:10px 6px 8px}
+  .hero-stats .v{font-size:19px}
+  .hero-cta .btn{flex:1 1 100%}
+}
+
+/* ---------- worries ---------- */
+.worries{background:var(--white)}
+.worry-list{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.worry-list li{display:flex;gap:14px;align-items:flex-start;background:var(--paper);border-radius:14px;padding:18px 20px;font-weight:500;line-height:1.7}
+.worry-list svg{flex-shrink:0;margin-top:2px}
+@media (max-width:640px){.worry-list{grid-template-columns:1fr}}
+.worry-answer{margin-top:44px;text-align:center}
+.worry-answer .down{display:block;margin:0 auto 18px;width:2px;height:44px;background:linear-gradient(var(--line),var(--sun))}
+.worry-answer p{font-family:var(--serif);font-size:clamp(22px,3.4vw,32px);font-weight:700;line-height:1.6}
+.worry-answer mark{background:linear-gradient(transparent 62%,var(--sun-soft) 62%);color:inherit;padding:0 2px}
+
+/* ---------- concept ---------- */
+.concept-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+@media (max-width:860px){.concept-grid{grid-template-columns:1fr;gap:36px}}
+.concept-copy p+p{margin-top:16px}
+.order{list-style:none;margin:0;padding:28px;background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow);display:grid;gap:12px;position:relative}
+.order li{display:grid;grid-template-columns:56px 1fr auto;gap:14px;align-items:center;padding:14px 16px;border-radius:14px;background:var(--paper)}
+.order li.first{background:var(--moss-soft);outline:2px solid var(--moss)}
+.order .n{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--white);font-family:var(--serif);font-weight:800;font-size:22px}
+.order li.first .n{background:var(--moss);color:#fff}
+.order b{display:block;font-size:16px}
+.order span{font-size:13px;color:var(--muted);line-height:1.5}
+.order .badge{font-size:11px;font-weight:700;letter-spacing:.12em;color:#fff;background:var(--moss);padding:4px 10px;border-radius:999px}
+@media (max-width:480px){.order{padding:16px}.order li{grid-template-columns:48px 1fr;position:relative}.order .n{width:48px;height:48px;font-size:20px}.order .badge{position:absolute;top:-9px;right:12px}}
+.order-caption{margin-top:14px;text-align:center;font-family:var(--serif);font-weight:700;color:var(--ink-soft)}
+
+/* ---------- how to ---------- */
+.howto{background:var(--paper-2)}
+.steps{list-style:none;padding:0;margin:48px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:step}
+.steps li{background:var(--white);border-radius:var(--radius);padding:28px 24px 26px;position:relative}
+.steps .num{font-family:var(--serif);font-size:13px;font-weight:700;letter-spacing:.2em;color:var(--sun)}
+.steps .ill{height:96px;display:grid;place-items:center;margin:10px 0 14px;background:var(--paper);border-radius:14px}
+.steps h3{font-size:21px}
+.steps p{margin-top:8px;font-size:15px;color:var(--ink-soft);line-height:1.8}
+.steps li:not(:last-child)::after{content:"";position:absolute;right:-15px;top:50%;width:10px;height:10px;border-top:2px solid var(--line);border-right:2px solid var(--line);transform:translateY(-50%) rotate(45deg);z-index:1}
+@media (max-width:760px){.steps{grid-template-columns:1fr}.steps li:not(:last-child)::after{right:50%;top:auto;bottom:-16px;transform:translateX(50%) rotate(135deg)}}
+.scenes-title{margin-top:72px;font-size:22px;text-align:center}
+.scenes{margin-top:24px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.scene{background:var(--white);border-radius:16px;padding:22px 18px;text-align:center}
+.scene .ic{width:64px;height:64px;margin:0 auto 10px;border-radius:50%;display:grid;place-items:center;background:var(--paper)}
+.scene b{display:block;font-family:var(--serif);font-size:17px}
+.scene p{margin-top:6px;font-size:13px;color:var(--muted);line-height:1.7}
+@media (max-width:860px){.scenes{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media (max-width:340px){.scene{padding:18px 10px}}
+.compare{margin:72px auto 0;max-width:760px;background:var(--white);border-radius:var(--radius);overflow:hidden}
+.compare h3{font-size:20px;text-align:center;padding:24px 20px 6px}
+.compare table{width:100%;border-collapse:collapse;font-size:15px}
+.compare th,.compare td{padding:14px 18px;border-top:1px solid var(--paper-2);text-align:center;line-height:1.5}
+.compare thead th{border-top:0;font-size:13px;color:var(--muted);font-weight:500}
+.compare thead th.us{color:var(--sun);font-weight:700}
+.compare tbody th{text-align:left;font-weight:500;color:var(--ink-soft);width:28%}
+.compare td.us{background:#FFF8F6;font-weight:700}
+@media (max-width:520px){.compare th,.compare td{padding:12px 10px;font-size:14px}}
+
+/* ---------- origin (dark) ---------- */
+.origin{background:var(--ink);color:#EEF0EE}
+.origin .eyebrow-en{color:#FF8C80}
+.origin .sec-lead{color:#C9D0CE}
+.origin-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+@media (max-width:900px){.origin-grid{grid-template-columns:minmax(0,1fr);gap:36px}}
+.mosaic{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);grid-template-rows:1fr 1fr;gap:10px;aspect-ratio:5/4}
+.mosaic figure{margin:0;position:relative;overflow:hidden;border-radius:14px;background:#2d3a3c}
+.mosaic figure:first-child{grid-row:1/3}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.mosaic figcaption{position:absolute;left:10px;bottom:10px;font-size:11px;background:rgba(31,42,44,.72);padding:3px 9px;border-radius:6px;color:#fff}
+.points{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.points li{border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:16px 16px 14px;line-height:1.6}
+.points b{display:block;font-family:var(--serif);font-size:17px;color:#fff}
+.points span{font-size:13px;color:#B9C2C0}
+@media (max-width:480px){.points{grid-template-columns:1fr}}
+.pride{margin-top:24px;display:flex;align-items:center;gap:14px;padding:14px 18px;border-radius:14px;background:rgba(255,255,255,.06);font-size:13px;line-height:1.6;color:#D5DBD9}
+.pride-logo{flex-shrink:0;width:84px;padding:8px 8px 6px;border-radius:10px;background:#fff}
+.pride-logo img{display:block;width:100%;height:auto}
+.pride>span:last-child{min-width:0;word-break:normal}
+@media (max-width:420px){.pride{gap:12px;padding:14px}.pride-logo{width:68px}}
+
+/* ---------- nutrition ---------- */
+.nutri-head{display:grid;grid-template-columns:1fr 340px;gap:40px;align-items:end}
+.nutri-head img{border-radius:var(--radius);aspect-ratio:4/3;object-fit:cover;width:100%}
+@media (max-width:860px){.nutri-head{grid-template-columns:1fr}.nutri-head img{aspect-ratio:16/9}}
+.big-stats{margin-top:44px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:760px){.big-stats{grid-template-columns:1fr}}
+.stat{background:var(--white);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
+.stat .label{font-size:14px;font-weight:700;color:var(--ink-soft)}
+.stat .value{margin-top:6px;font-family:var(--serif);font-weight:800;font-size:clamp(40px,6vw,56px);line-height:1.15}
+.stat .value small{font-size:.42em;margin-left:4px}
+.stat.vd .value{color:var(--sun)}
+.stat.fb .value{color:var(--moss)}
+.days{display:flex;gap:6px;margin-top:16px}
+.day{flex:1;height:38px;border-radius:10px;display:grid;place-items:center;font-size:12px;font-weight:700;color:#fff}
+.fb .day{background:var(--moss)}
+.days .eq{flex:0 0 auto;align-self:center;font-family:var(--serif);font-weight:800;font-size:20px;color:var(--moss)}
+.fb .day{height:auto;min-height:46px;padding:6px 8px;text-align:center;line-height:1.35}
+.day.off{background:var(--paper-2)!important;color:var(--muted)}
+/* VD：1日にとりたい量との比較（横棒） */
+.vd-chart{margin:18px 0 0;position:relative}
+.vc-row+.vc-row{margin-top:12px}
+.vc-head{font-size:13px;color:var(--ink-soft)}
+.vc-head small{margin-left:6px;font-size:11px;color:var(--muted)}
+.vc-track{position:relative;margin-top:5px;height:22px}
+.vc-fill{position:absolute;left:0;top:0;bottom:0;width:calc(var(--v) * 50%);border-radius:0 4px 4px 0;background:#B8BFBD}
+.vc-row.us .vc-fill{background:var(--sun)}
+.vc-val{position:absolute;top:50%;left:calc(var(--v) * 50% + 8px);transform:translateY(-50%);font-size:13px;font-weight:700;line-height:1;color:var(--ink);white-space:nowrap}
+.vc-row.us .vc-val{left:auto;right:8px;color:#fff}
+.vc-track::after{content:"";position:absolute;left:50%;top:-4px;bottom:-4px;border-left:1px dashed rgba(31,42,44,.45)}
+.vc-axis{position:relative;height:16px;margin-top:6px;border-top:1px solid var(--paper-2);font-size:10px;color:var(--muted)}
+.vc-axis span{position:absolute;top:3px;transform:translateX(-50%);white-space:nowrap}
+.vc-axis span:first-child{transform:none}
+.vc-axis span:last-child{transform:translateX(-100%)}
+.stat p{margin-top:14px;font-size:14px;color:var(--ink-soft);line-height:1.8}
+.compare-cards{margin-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:760px){.compare-cards{grid-template-columns:1fr}}
+.cc{background:var(--white);border-radius:var(--radius);padding:24px 28px}
+.cc h3{font-size:18px;line-height:1.5}
+.cc h3 em{font-style:normal;color:var(--sun);font-size:1.5em;margin:0 2px}
+.bars{margin-top:16px;display:grid;gap:8px}
+.bar{display:grid;grid-template-columns:118px 1fr;align-items:center;gap:10px;font-size:13px}
+.bar .track{height:14px;border-radius:7px;background:var(--paper-2);overflow:hidden}
+.bar .fill{display:block;height:100%;border-radius:7px;background:var(--muted)}
+.bar.us .fill{background:var(--sun)}
+.bar.us{font-weight:700}
+.cc .note{margin-top:12px}
+.more-nutri{margin-top:36px;text-align:center}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:14px}
+.chip{background:var(--white);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500}
+.facts{margin:36px auto 0;max-width:560px;background:var(--white);border-radius:14px;border:1px solid var(--line)}
+.facts summary{cursor:pointer;padding:16px 20px;font-weight:700;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.facts summary::-webkit-details-marker{display:none}
+.facts summary::after{content:"+";font-size:20px;font-weight:400;color:var(--muted)}
+.facts[open] summary::after{content:"−"}
+.facts table{width:100%;border-collapse:collapse;font-size:14px}
+.facts td{padding:9px 20px;border-top:1px solid var(--paper-2)}
+.facts td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.facts td.indent{padding-left:36px;color:var(--ink-soft)}
+.facts .note{padding:12px 20px 16px}
+
+/* ---------- research & media ---------- */
+.research{background:var(--white)}
+.research-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+@media (max-width:860px){.research-grid{grid-template-columns:1fr;gap:44px}}
+.timeline{list-style:none;padding:0;margin:28px 0 0;position:relative}
+.timeline::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--paper-2)}
+.timeline li{position:relative;padding:0 0 22px 34px;line-height:1.7}
+.timeline li::before{content:"";position:absolute;left:0;top:6px;width:16px;height:16px;border-radius:50%;background:var(--white);border:2px solid var(--line)}
+.timeline li.now::before{background:var(--sun);border-color:var(--sun);box-shadow:0 0 0 5px var(--sun-soft)}
+.timeline .y{font-family:var(--serif);font-weight:800;font-size:15px}
+.timeline .t{font-size:15px;color:var(--ink-soft)}
+.timeline li.now .t{color:var(--ink);font-weight:700}
+.media-list{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.media-list li{background:var(--paper);border-radius:12px;padding:12px 14px;line-height:1.45}
+.media-list small{display:block;font-size:11px;color:var(--muted)}
+.media-list b{font-size:14px}
+
+/* ---------- voices ---------- */
+.voices-grid{margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media (max-width:860px){.voices-grid{grid-template-columns:1fr}}
+.voice{position:relative;background:var(--white);border-radius:var(--radius);padding:28px 26px 24px;border:1.5px dashed #D8C9AC}
+.voice .ph{position:absolute;top:-11px;left:20px;background:#FFF9EC;border:1px dashed #B9A889;color:#8A7957;font-size:11px;font-weight:700;padding:1px 10px;border-radius:6px}
+.voice .scene-tag{font-size:12px;font-weight:700;color:var(--moss);letter-spacing:.08em}
+.voice blockquote{margin:10px 0 0;font-family:var(--serif);font-size:17px;line-height:1.85;font-weight:500}
+.voice .who{margin-top:18px;display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted)}
+.voice .av{width:36px;height:36px;border-radius:50%;background:var(--paper-2);display:grid;place-items:center;font-family:var(--serif);font-weight:700;color:var(--ink-soft)}
+
+/* ---------- plans ---------- */
+.plans{background:var(--paper-2)}
+.plan-switch{margin:40px auto 0;display:flex;max-width:520px;background:var(--white);border-radius:999px;padding:6px;border:1px solid var(--line)}
+.plan-switch button{flex:1;min-height:52px;border:0;background:transparent;border-radius:999px;cursor:pointer;font-weight:700;font-size:15px;color:var(--ink-soft);display:flex;align-items:center;justify-content:center;gap:8px;transition:background .2s,color .2s}
+.plan-switch button[aria-selected="true"]{background:var(--ink);color:#fff}
+.plan-switch .off{font-size:11px;background:var(--sun);color:#fff;border-radius:999px;padding:2px 8px}
+.product{margin:24px auto 0;max-width:960px;background:var(--white);border-radius:24px;box-shadow:var(--shadow);display:grid;grid-template-columns:.9fr 1.1fr;overflow:hidden}
+@media (max-width:800px){.product{grid-template-columns:1fr}}
+.product-visual{background:radial-gradient(circle at 50% 40%,#fff,var(--paper) 70%);display:grid;place-items:center;padding:36px;position:relative;min-height:300px}
+.pv-stack{position:relative;width:70%;max-width:260px;aspect-ratio:1/1}
+.pv-stack .pv-s{position:absolute;width:34%;filter:drop-shadow(0 12px 16px rgba(31,42,44,.18))}
+.pv-stack .pv-s img{display:block;width:100%;height:auto}
+.pv-stack .pv-s:nth-child(1){left:12%;top:5%;transform:rotate(-10deg)}
+.pv-stack .pv-s:nth-child(2){left:33%;top:0;transform:rotate(-1deg)}
+.pv-stack .pv-s:nth-child(3){left:54%;top:6%;transform:rotate(9deg)}
+.pv-count{position:absolute;right:22px;bottom:22px;width:78px;height:78px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;text-align:center;line-height:1.1;font-family:var(--serif)}
+.pv-count b{font-size:26px;display:block}
+.pv-count small{font-size:11px}
+.product-body{padding:36px 36px 32px}
+@media (max-width:520px){.product-body{padding:28px 20px 24px}}
+.product-name{font-size:22px;line-height:1.5}
+.product-meta{margin-top:4px;font-size:13px;color:var(--muted)}
+.price{margin-top:18px;display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px}
+.price .was{font-size:15px;color:var(--muted);text-decoration:line-through}
+.price .now{font-family:var(--serif);font-weight:800;font-size:40px;line-height:1.1;color:var(--sun)}
+.price .now small{font-size:14px;color:var(--ink-soft);font-family:var(--sans);font-weight:500;margin-left:2px}
+.price .per{font-size:13px;color:var(--ink-soft);background:var(--paper);border-radius:6px;padding:2px 8px}
+.ship{margin-top:6px;font-size:13px;color:var(--ink-soft)}
+.field{margin-top:22px}
+.field-label{display:block;font-size:13px;font-weight:700;color:var(--ink-soft);margin-bottom:8px}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg label{flex:1;min-width:90px;position:relative}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg span{display:flex;align-items:center;justify-content:center;min-height:46px;border:1.5px solid var(--line);border-radius:12px;font-size:14px;font-weight:700;cursor:pointer;transition:border-color .15s,background .15s}
+.seg input:checked+span{border-color:var(--ink);background:var(--paper)}
+.seg input:focus-visible+span{outline:2px solid var(--sun);outline-offset:2px}
+.qty{display:inline-flex;align-items:center;border:1.5px solid var(--line);border-radius:12px;overflow:hidden}
+.qty button{width:46px;height:46px;border:0;background:var(--white);cursor:pointer;font-size:20px}
+.qty button:hover{background:var(--paper)}
+.qty output{min-width:48px;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
+.buy-row{margin-top:26px}
+.benefits{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:8px;font-size:14px}
+.benefits li{display:flex;gap:10px;align-items:flex-start;line-height:1.6}
+.benefits svg{flex-shrink:0;margin-top:3px}
+.trial{margin:20px auto 0;max-width:960px;border-radius:20px;background:var(--white);border:1.5px solid var(--sun);display:flex;align-items:center;gap:24px;padding:22px 28px;flex-wrap:wrap}
+.trial .tl{flex:1;min-width:240px}
+.trial .lbl{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;color:#fff;background:var(--sun);padding:3px 10px;border-radius:999px}
+.trial h3{margin-top:8px;font-size:20px}
+.trial p{font-size:13px;color:var(--ink-soft);margin-top:2px}
+.trial .tp{font-family:var(--serif);font-weight:800;font-size:30px;color:var(--ink)}
+.trial .tp small{font-family:var(--sans);font-size:12px;font-weight:500;color:var(--ink-soft)}
+.plans .note.center{margin-top:22px}
+
+/* ---------- faq ---------- */
+.faq-list{margin-top:40px;display:grid;gap:12px}
+.faq-list details{background:var(--white);border-radius:14px;border:1px solid var(--line)}
+.faq-list summary{cursor:pointer;list-style:none;padding:20px 56px 20px 60px;position:relative;font-weight:700;line-height:1.6}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::before{content:"Q";position:absolute;left:22px;top:17px;font-family:var(--serif);font-size:20px;color:var(--sun);font-weight:800}
+.faq-list summary::after{content:"";position:absolute;right:24px;top:50%;width:10px;height:10px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+.faq-list details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.faq-list .a{padding:0 24px 22px 60px;color:var(--ink-soft);font-size:15px;position:relative}
+.faq-list .a::before{content:"A";position:absolute;left:22px;top:-3px;font-family:var(--serif);font-size:20px;color:var(--moss);font-weight:800}
+
+/* ---------- final cta ---------- */
+.final{position:relative;overflow:hidden;background:var(--white);text-align:center}
+.final .sunbig{position:absolute;width:420px;height:420px;border-radius:50%;background:var(--sun-soft);left:50%;top:-250px;transform:translateX(-50%)}
+.final .inner{position:relative}
+.final h2{font-size:clamp(28px,5vw,48px);line-height:1.5}
+.final p{margin-top:16px;color:var(--ink-soft)}
+.final .btns{margin-top:32px;display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+
+/* ---------- footer ---------- */
+.site-footer{background:var(--ink);color:#C9D0CE;padding:56px 0 120px;font-size:13px;line-height:1.9}
+.footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:36px}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr}}
+.site-footer .brand-name{color:#fff}
+.site-footer h4{margin:0 0 10px;font-size:13px;color:#fff;letter-spacing:.1em}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer a{text-decoration:none;color:#C9D0CE}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.disclaimer{margin-top:40px;padding-top:24px;border-top:1px solid rgba(255,255,255,.12);font-size:12px;color:#97A19F}
+
+/* ---------- sticky cta (mobile) ---------- */
+.sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:35;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));display:none;align-items:center;gap:12px;transform:translateY(110%);transition:transform .25s}
+.sticky-cta.show{transform:none}
+.sticky-cta .sc-price{line-height:1.25;flex-shrink:0}
+.sticky-cta .sc-price small{display:block;font-size:11px;color:var(--sun);font-weight:700}
+.sticky-cta .sc-price b{font-family:var(--serif);font-size:20px}
+.sticky-cta .sc-price b span{font-size:11px;font-family:var(--sans);font-weight:500;color:var(--muted)}
+.sticky-cta .btn{flex:1;min-height:48px;padding:0 12px;font-size:15px}
+@media (max-width:860px){.sticky-cta{display:flex}}
+
+/* ---------- drawer & modal ---------- */
+.scrim{position:fixed;inset:0;background:rgba(20,26,27,.45);z-index:50;opacity:0;pointer-events:none;transition:opacity .2s}
+.scrim.show{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:var(--paper);z-index:60;transform:translateX(100%);transition:transform .28s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column}
+.drawer.open{transform:none}
+.drawer-head{display:flex;align-items:center;justify-content:space-between;padding:calc(18px + env(safe-area-inset-top,0px)) max(20px,env(safe-area-inset-right,0px)) 18px 20px;border-bottom:1px solid var(--line);background:var(--white)}
+.drawer-head h2{font-size:20px}
+.icon-btn{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--white);cursor:pointer;display:grid;place-items:center}
+.drawer-body{flex:1;overflow:auto;padding:16px max(20px,env(safe-area-inset-right,0px)) 16px 20px}
+.empty{text-align:center;color:var(--muted);padding:56px 0;font-size:14px}
+.empty .btn{margin-top:18px}
+.line-item{display:grid;grid-template-columns:64px 1fr;gap:14px;background:var(--white);border-radius:14px;padding:14px;margin-bottom:10px}
+.li-thumb{width:64px;height:64px;border-radius:10px;background:var(--paper);display:grid;place-items:center;padding:6px}
+.li-thumb img{display:block;height:100%;width:auto}
+.li-name{font-weight:700;font-size:14px;line-height:1.5}
+.li-type{display:inline-block;margin-top:4px;font-size:11px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--paper-2);color:var(--ink-soft)}
+.li-type.sub{background:var(--sun-soft);color:var(--sun-deep)}
+.li-row{margin-top:8px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.li-row .qty button{width:34px;height:34px;font-size:16px}
+.li-row .qty output{min-width:30px;font-size:14px}
+.li-price{font-weight:700;font-variant-numeric:tabular-nums}
+.li-remove{font-size:12px;color:var(--muted);background:none;border:0;cursor:pointer;text-decoration:underline;padding:0;margin-top:6px}
+.drawer-foot{background:var(--white);border-top:1px solid var(--line);padding:16px max(20px,env(safe-area-inset-right,0px)) calc(16px + env(safe-area-inset-bottom,0px)) 20px}
+.sum-row{display:flex;justify-content:space-between;font-size:14px;line-height:2}
+.sum-row.total{font-size:17px;font-weight:700;border-top:1px solid var(--paper-2);margin-top:6px;padding-top:6px}
+.sum-row.total b{font-family:var(--serif);font-size:24px;color:var(--sun)}
+.drawer-foot .btn{margin-top:12px}
+.drawer-foot .note{margin-top:10px;text-align:center}
+.modal{position:fixed;inset:0;z-index:70;display:grid;place-items:center;padding:16px;pointer-events:none;opacity:0;transition:opacity .2s}
+.modal.open{opacity:1;pointer-events:auto}
+.modal-card{background:var(--white);border-radius:22px;width:min(560px,100%);max-height:calc(100vh - 32px);overflow:auto;box-shadow:0 30px 80px rgba(0,0,0,.25)}
+.modal-head{padding:22px 24px 0;display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.modal-head h2{font-size:22px;line-height:1.4}
+.demo-pill{display:inline-block;font-size:11px;font-weight:700;background:var(--ink);color:#fff;padding:2px 10px;border-radius:999px;margin-bottom:8px;letter-spacing:.08em}
+.modal-body{padding:18px 24px 24px}
+.steps-bar{display:flex;gap:6px;margin-bottom:18px}
+.steps-bar span{flex:1;text-align:center;font-size:11px;font-weight:700;padding:6px 0;border-radius:8px;background:var(--paper);color:var(--muted)}
+.steps-bar span.on{background:var(--ink);color:#fff}
+.confirm-table{width:100%;border-collapse:collapse;font-size:14px}
+.confirm-table th,.confirm-table td{padding:10px 0;border-bottom:1px solid var(--paper-2);text-align:left;vertical-align:top;line-height:1.6}
+.confirm-table th{width:40%;color:var(--ink-soft);font-weight:500;padding-right:12px}
+.terms{margin-top:18px;background:#FFF8F6;border:1px solid #F1CFC9;border-radius:14px;padding:16px 18px}
+.terms h3{font-family:var(--sans);font-size:14px;color:var(--sun-deep);letter-spacing:.04em}
+.terms dl{margin:10px 0 0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:13px;line-height:1.6}
+.terms dt{color:var(--ink-soft);font-weight:700}
+.terms dd{margin:0}
+.modal-actions{margin-top:20px;display:flex;gap:10px;flex-wrap:wrap}
+.modal-actions .btn{flex:1}
+.thanks{text-align:center;padding:12px 0 8px}
+.thanks .ok{width:72px;height:72px;border-radius:50%;background:var(--moss-soft);display:grid;place-items:center;margin:0 auto 16px}
+.thanks h3{font-size:22px}
+.thanks p{margin-top:10px;color:var(--ink-soft);font-size:14px}
+.toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:12px 20px;border-radius:999px;font-size:14px;font-weight:700;z-index:80;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.no-scroll{overflow:hidden}
+:focus-visible{outline:2px solid var(--sun);outline-offset:2px}
+
+/* GitHub Pages 版だけに出すデモ表示 */
+.demo-strip{background:#F6E7B8;color:#4A3D18;font-size:12px;font-weight:700;line-height:1.6;text-align:center;letter-spacing:.04em;padding-block:6px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+</style>
+</head>
+<body>
+<div class="demo-strip" role="note">関係者確認用のデモページです。実際の購入はできません。</div>
+<div class="announce" id="announce">
+  はじめての方へ　<strong>お試し7包セット 送料無料</strong><span class="tbd">仮</span>
+</div>
+
+<header class="site-header" id="header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="富士ヶ嶺 ジェルタイプ トップへ">
+      <span class="brand-sun" aria-hidden="true"></span>
+      <span class="brand-text"><span class="brand-sub">最高級きくらげ</span><span class="brand-name">富士ヶ嶺<span class="bn-type">ジェルタイプ</span></span></span>
+    </a>
+    <nav class="gnav" aria-label="ページ内メニュー">
+      <a href="#vegefirst">ベジファースト</a>
+      <a href="#howto">使い方</a>
+      <a href="#origin">富士ヶ嶺について</a>
+      <a href="#nutrition">栄養</a>
+      <a href="#plans">定期便・購入</a>
+      <a href="#faq">よくある質問</a>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn-primary btn-sm header-buy" href="#plans">購入する</a>
+      <button class="cart-btn" id="cartBtn" aria-label="カートを開く" aria-controls="cart">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.2"/><circle cx="9.5" cy="20" r="1.2"/><circle cx="17.5" cy="20" r="1.2"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ======================= HERO ======================= -->
+<section class="hero" id="top">
+  <div class="container hero-grid">
+    <div class="hero-head">
+      <h1>毎朝、<br><span class="accent">まず</span>一包。</h1>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hv-pack"><img src="assets/fujigane-gel-package.png" alt="富士ヶ嶺 ジェルタイプの個包装"></div>
+      <p class="hv-caption">※写真は試作段階のパッケージです</p>
+    </div>
+
+    <div class="hero-body">
+      <p class="hero-lead">ビタミンDと食物繊維は、ふだんの食事で足りなくなりがちな栄養素。富士山麓で育てた最高級きくらげ「富士ヶ嶺」は、その両方をたっぷりふくむ食材です。ぎゅっと凝縮したジェルなら、いつもの味噌汁やお茶に混ぜるだけ。毎朝ひと包で、足りない栄養をこつこつ積み重ねられる、いちばんやさしいベジファーストです。</p>
+      <ul class="hero-stats">
+        <li><span class="k">ビタミンD</span><span class="v">約2<small>日分</small></span><span class="tbd">要確認</span></li>
+        <li><span class="k">食物繊維</span><span class="v long">サラダ<small>1食分</small></span><span class="tbd">要確認</span></li>
+        <li><span class="k">富士山麓</span><span class="v long">農薬不使用</span><span class="k">国産きくらげ</span></li>
+      </ul>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#plans">定期便ではじめる <span class="arrow">→</span></a>
+        <a class="btn btn-ghost" href="#trial">まずは7包お試し</a>
+      </div>
+      <p class="note">※1包あたり。ビタミンDは消費者庁「栄養素等表示基準値」との比較。食物繊維はレタス中心のサラダ1食分（約70〜100g）との比較。数値は成分分析の結果で確定します。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= WORRIES ======================= -->
+<section class="section worries">
+  <div class="container narrow">
+    <div class="center">
+      <p class="eyebrow-en">Morning</p>
+      <h2 class="sec-title">朝ごはん、<br class="sp">こうなっていませんか？</h2>
+    </div>
+    <ul class="worry-list">
+      <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D2302A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M8 12l3 3 5-6"/></svg>時間がなくて、コーヒーだけで家を出てしまう</li>
+      <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D2302A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M8 12l3 3 5-6"/></svg>食物繊維が足りていない自覚はあるけれど、朝から用意するのは大変</li>
+      <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D2302A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M8 12l3 3 5-6"/></svg>体のために何か始めたい。でも、続けられる自信がない</li>
+      <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#D2302A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M8 12l3 3 5-6"/></svg>サプリメントは味気なくて、いつの間にかやめてしまった</li>
+    </ul>
+    <div class="worry-answer">
+      <span class="down" aria-hidden="true"></span>
+      <p>それなら、<br class="sp">いつもの一杯に<br class="sp"><mark>「一包」足すだけ。</mark></p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= CONCEPT ======================= -->
+<section class="section concept" id="vegefirst">
+  <div class="container concept-grid">
+    <div class="concept-copy">
+      <p class="eyebrow-en">Vege First</p>
+      <h2 class="sec-title">ベジファーストを、<br>もっとかんたんに。</h2>
+      <p class="sec-lead">ベジファーストは、食事のはじめに野菜やきのこなど、食物繊維の多いものから食べる習慣のこと。とはいえ、忙しい朝にサラダを用意するのはなかなか大変です。</p>
+      <p class="sec-lead">富士ヶ嶺ジェルタイプなら、封を切って、いつもの一杯に混ぜるだけ。それが、その日のいちばん最初のひと口になります。</p>
+    </div>
+    <div>
+      <ol class="order">
+        <li class="first"><span class="n">1</span><div><b>一包を混ぜた味噌汁</b><span>まずは富士ヶ嶺のきくらげから</span></div><span class="badge">FIRST</span></li>
+        <li><span class="n">2</span><div><b>野菜・おかず</b><span>卵や納豆、焼き魚など</span></div></li>
+        <li><span class="n">3</span><div><b>ごはん・パン</b><span>主食は最後にゆっくりと</span></div></li>
+      </ol>
+      <p class="order-caption">食べる順番を、少し変えるだけ。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= HOW TO ======================= -->
+<section class="section howto" id="howto">
+  <div class="container">
+    <div class="center">
+      <p class="eyebrow-en">How to</p>
+      <h2 class="sec-title">使い方は、かんたん3ステップ</h2>
+    </div>
+    <ol class="steps">
+      <li>
+        <span class="num">STEP 1</span>
+        <div class="ill" aria-hidden="true">
+          <svg width="80" height="72" viewBox="0 0 80 72" fill="none" stroke="#1F2A2C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="22" y="12" width="36" height="52" rx="3" fill="#E9ECEE"/><path d="M22 20h36" stroke-dasharray="3 3"/><path d="M58 20l8-8" stroke="#D2302A"/><circle cx="40" cy="38" r="5" fill="#D2302A" stroke="none"/></svg>
+        </div>
+        <h3>封を切る</h3>
+        <p>1回分ずつの個包装。計量いらずで、そのまま使えます。</p>
+      </li>
+      <li>
+        <span class="num">STEP 2</span>
+        <div class="ill" aria-hidden="true">
+          <svg width="88" height="72" viewBox="0 0 88 72" fill="none" stroke="#1F2A2C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 34h60a30 26 0 0 1-60 0z" fill="#fff"/><path d="M30 60h28"/><path d="M60 8L46 40" stroke="#5B7A45" stroke-width="3"/><path d="M28 44c6 4 20 4 30 0" stroke="#5B7A45" stroke-dasharray="2 4"/></svg>
+        </div>
+        <h3>混ぜる</h3>
+        <p>味噌汁・お茶・ヨーグルトに、1包をよく混ぜてください。</p>
+      </li>
+      <li>
+        <span class="num">STEP 3</span>
+        <div class="ill" aria-hidden="true">
+          <svg width="88" height="72" viewBox="0 0 88 72" fill="none" stroke="#1F2A2C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 34h60a30 26 0 0 1-60 0z" fill="#fff"/><path d="M30 60h28"/><path d="M34 26c-3-4 3-6 0-10M44 26c-3-4 3-6 0-10M54 26c-3-4 3-6 0-10"/><rect x="62" y="4" width="22" height="14" rx="7" fill="#D2302A" stroke="none"/><text x="73" y="14.5" font-size="8" text-anchor="middle" fill="#fff" stroke="none" font-family="sans-serif" font-weight="700">1st</text></svg>
+        </div>
+        <h3>最初にいただく</h3>
+        <p>朝ごはんの「最初のひと口」に。これでベジファーストの完成です。</p>
+      </li>
+    </ol>
+
+    <h3 class="scenes-title">おすすめの組み合わせ</h3>
+    <div class="scenes">
+      <div class="scene">
+        <div class="ic" aria-hidden="true"><svg width="38" height="38" viewBox="0 0 64 64" fill="none" stroke="#1F2A2C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 30h48a24 22 0 0 1-48 0z"/><path d="M24 54h16"/><path d="M26 22c-3-4 3-6 0-10M38 22c-3-4 3-6 0-10"/></svg></div>
+        <b>味噌汁に</b>
+        <p>だしの香りと相性よし。朝の定番に。</p>
+      </div>
+      <div class="scene">
+        <div class="ic" aria-hidden="true"><svg width="38" height="38" viewBox="0 0 64 64" fill="none" stroke="#1F2A2C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M16 22h32l-4 32H20z"/><path d="M26 16c-3-4 3-6 0-10M38 16c-3-4 3-6 0-10"/></svg></div>
+        <b>お茶・白湯に</b>
+        <p>朝いちばんの温かい一杯に溶かして。</p>
+      </div>
+      <div class="scene">
+        <div class="ic" aria-hidden="true"><svg width="38" height="38" viewBox="0 0 64 64" fill="none" stroke="#1F2A2C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 28h40"/><path d="M15 28l5 26h24l5-26"/><path d="M46 8l-8 20"/><path d="M22 28c2-6 16-6 20 0"/></svg></div>
+        <b>ヨーグルトに</b>
+        <p><span style="white-space:nowrap">はちみつや</span>フルーツと一緒にどうぞ。</p>
+      </div>
+      <div class="scene">
+        <div class="ic" aria-hidden="true"><svg width="38" height="38" viewBox="0 0 64 64" fill="none" stroke="#1F2A2C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 22h30v26a8 8 0 0 1-8 8H22a8 8 0 0 1-8-8z"/><path d="M44 28h4a6 6 0 0 1 0 12h-4"/><path d="M24 16c-3-4 3-6 0-10M34 16c-3-4 3-6 0-10"/></svg></div>
+        <b>スープにも</b>
+        <p>コンソメやポタージュなど洋風にも。</p>
+      </div>
+    </div>
+
+    <div class="compare">
+      <h3>きくらげの栄養を、手間なしで毎朝。</h3>
+      <table>
+        <thead><tr><th></th><th>乾燥きくらげ</th><th class="us">ジェルタイプ</th></tr></thead>
+        <tbody>
+          <tr><th>下ごしらえ</th><td>水で戻す・刻む</td><td class="us">いらない</td></tr>
+          <tr><th>使うまで</th><td>6時間〜</td><td class="us">数秒</td></tr>
+          <tr><th>分量</th><td>毎回はかる</td><td class="us">1包でちょうど</td></tr>
+          <tr><th>持ち歩き</th><td>△</td><td class="us">個包装でOK</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= ORIGIN ======================= -->
+<section class="section origin on-dark" id="origin">
+  <div class="container origin-grid">
+    <div class="mosaic">
+      <figure><img src="assets/kikurage-zaru.jpg" alt="ざるに盛られた肉厚な富士ヶ嶺きくらげ" loading="lazy"><figcaption>最高級きくらげ「富士ヶ嶺」</figcaption></figure>
+      <figure><img src="assets/container-fuji.jpg" alt="富士山を望む栽培コンテナ" loading="lazy"><figcaption>富士山麓のコンテナ栽培</figcaption></figure>
+      <figure><img src="assets/container-inside.jpg" alt="コンテナ内で育つきくらげ" loading="lazy"><figcaption>ITで管理された栽培環境</figcaption></figure>
+    </div>
+    <div>
+      <p class="eyebrow-en">Our Kikurage</p>
+      <h2 class="sec-title">原料は、富士山麓で<br>育てた「富士ヶ嶺」。</h2>
+      <p class="sec-lead">富士山ファーム＆ガーデンは、2008年から一途にきくらげを研究し、育ててきました。バナジウムを含む富士山の湧水を使い、農薬は使いません。天候や外部環境に左右されにくいコンテナで、一年を通して栽培しています。肉厚でプリッとした食感は「これまでのきくらげとは別物」と言われるほど。その富士ヶ嶺を、毎日とりやすいジェルにしました。</p>
+      <ul class="points">
+        <li><b>農薬不使用</b><span>農薬を使わず、清潔なコンテナで</span></li>
+        <li><b>富士山の湧水</b><span>バナジウムを含む清らかな水</span></li>
+        <li><b>自社一貫管理</b><span>栽培から加工・出荷までトレース</span></li>
+        <li><b>2008年から研究</b><span>約20年かけて磨いた「熊谷流」栽培作法</span></li>
+      </ul>
+      <div class="pride"><span class="pride-logo"><img src="assets/ishoku-dogen-logo.png" alt="一般社団法人日本医食同源研究所" width="188" height="164" loading="lazy"></span><span>富士ヶ嶺きくらげは、一般社団法人日本医食同源研究所「JAPAN Food Culture PRIDE」赤色マーク第一号を取得しています。<span class="tbd">ロゴ使用許諾 確認</span></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= NUTRITION ======================= -->
+<section class="section nutrition" id="nutrition">
+  <div class="container">
+    <div class="nutri-head">
+      <div>
+        <p class="eyebrow-en">Nutrition</p>
+        <h2 class="sec-title">1包に、<br class="sp">富士ヶ嶺のちから。</h2>
+        <p class="sec-lead">きくらげは、きのこの中でも栄養価が高いことで知られる食材。なかでも富士ヶ嶺は、ビタミンDやアミノ酸を豊富に含んでいます。</p>
+      </div>
+      <img src="assets/kikurage-close.jpg" alt="艶のある肉厚な富士ヶ嶺きくらげのアップ" loading="lazy">
+    </div>
+
+    <div class="big-stats">
+      <div class="stat vd">
+        <div class="label">ビタミンD（1包あたり）<span class="tbd">要確認</span></div>
+        <div class="value">約2<small>日分</small></div>
+        <figure class="vd-chart" role="img" aria-label="1日にとりたいビタミンDの量を1日分とすると、ジェル1包は約2日分">
+          <div class="vc-row">
+            <div class="vc-head">1日にとりたい量<small>9.0μg</small></div>
+            <div class="vc-track" style="--v:1"><span class="vc-fill"></span><span class="vc-val">1日分</span></div>
+          </div>
+          <div class="vc-row us">
+            <div class="vc-head">ジェル1包<small>◯μg</small></div>
+            <div class="vc-track" style="--v:2"><span class="vc-fill"></span><span class="vc-val">約2日分</span></div>
+          </div>
+          <div class="vc-axis" aria-hidden="true"><span style="left:0">0</span><span style="left:50%">1日分</span><span style="left:100%">2日分</span></div>
+        </figure>
+        <p>日光を浴びる機会が少ない方や、魚をあまり食べない方には不足しがちな栄養素。1包で、1日にとりたい量の約2日分<span class="tbd">◯μg</span>。</p>
+        <p class="note" style="margin-top:8px">※1日にとりたい量は、消費者庁「栄養素等表示基準値（2025）」のビタミンD 9.0μg。</p>
+      </div>
+      <div class="stat fb">
+        <div class="label">食物繊維（1包あたり）<span class="tbd">要確認</span></div>
+        <div class="value">サラダ<small>1食分</small></div>
+        <div class="days"><span class="day">ジェル1包<br>（約30g）</span><span class="eq">≒</span><span class="day">サラダ1皿<br>（約70〜100g）</span></div>
+        <p>ベジファーストの主役。1包で、レタス中心のサラダ1皿分ほどの食物繊維がとれます<span class="tbd">◯g</span>。</p>
+        <p class="note" style="margin-top:8px">※レタス中心のグリーンサラダ1食（約70〜100g）の食物繊維 約1.0〜2.5gとの比較。<span class="tbd">出典確認</span></p>
+      </div>
+    </div>
+
+    <div class="compare-cards">
+      <div class="cc">
+        <h3>ビタミンDは、一般的なきくらげの<em>6</em>倍以上</h3>
+        <div class="bars" data-bars>
+          <div class="bar"><span>一般的なきくらげ</span><span class="track"><span class="fill" style="width:16%"></span></span></div>
+          <div class="bar us"><span>富士ヶ嶺</span><span class="track"><span class="fill" style="width:100%"></span></span></div>
+        </div>
+        <p class="note">※乾燥きくらげ100gあたり。富士ヶ嶺：849μg（日本食品分析センター調べ）。一般的なきくらげ：日本食品標準成分表（八訂）との比較。</p>
+      </div>
+      <div class="cc">
+        <h3>BCAAなどのアミノ酸は、約<em>10</em>倍</h3>
+        <div class="bars" data-bars>
+          <div class="bar"><span>一般的なきくらげ</span><span class="track"><span class="fill" style="width:10%"></span></span></div>
+          <div class="bar us"><span>富士ヶ嶺</span><span class="track"><span class="fill" style="width:100%"></span></span></div>
+        </div>
+        <p class="note">※住友化学「Biondo」成分分析レポートによる比較（乾燥きくらげ）。表現は確認中です。<span class="tbd">要確認</span></p>
+      </div>
+    </div>
+
+    <div class="more-nutri">
+      <p style="font-weight:700">そのほかにも、こんな成分が</p>
+      <div class="chips">
+        <span class="chip">βグルカン</span><span class="chip">カルシウム</span><span class="chip">鉄</span><span class="chip">植物性コラーゲン</span><span class="chip">葉酸</span><span class="chip">ビタミンB群</span><span class="chip">レスベラトロール（研究中）</span>
+      </div>
+    </div>
+
+    <details class="facts">
+      <summary>栄養成分表示（1包 約30gあたり）<span class="tbd">仮</span></summary>
+      <table>
+        <tr><td>エネルギー</td><td>◯ kcal</td></tr>
+        <tr><td>たんぱく質</td><td>◯ g</td></tr>
+        <tr><td>脂質</td><td>◯ g</td></tr>
+        <tr><td>炭水化物</td><td>◯ g</td></tr>
+        <tr><td class="indent">糖質</td><td>◯ g</td></tr>
+        <tr><td class="indent">食物繊維</td><td>◯ g</td></tr>
+        <tr><td>食塩相当量</td><td>◯ g</td></tr>
+        <tr><td>ビタミンD</td><td>◯ μg</td></tr>
+      </table>
+      <p class="note">※分析結果の確定後に掲載します。</p>
+    </details>
+  </div>
+</section>
+
+<!-- ======================= RESEARCH & MEDIA ======================= -->
+<section class="section research" id="research">
+  <div class="container research-grid">
+    <div>
+      <p class="eyebrow-en">Research</p>
+      <h2 class="sec-title">おいしさの、その先へ。</h2>
+      <p class="sec-lead">大学や研究機関と連携し、富士ヶ嶺に含まれる成分の研究を続けています。現在、富士ヶ嶺ジェルタイプを継続して食べていただくヒト試験を進めています。結果がまとまり次第、このページでお知らせします。</p>
+      <ol class="timeline">
+        <li><div class="y">2008</div><div class="t">富士山麓できくらげの栽培研究をスタート</div></li>
+        <li><div class="y">2025</div><div class="t">住友化学「Biondo」で成分分析。アミノ酸の豊富さが明らかに</div></li>
+        <li class="now"><div class="y">2026</div><div class="t">ジェルタイプのヒト試験を実施中</div></li>
+        <li><div class="y">COMING</div><div class="t">試験結果を公開予定</div></li>
+      </ol>
+    </div>
+    <div>
+      <p class="eyebrow-en">Media</p>
+      <h2 class="sec-title">テレビでも、<br class="sp">紹介されています。</h2>
+      <p class="sec-lead">原料の富士ヶ嶺きくらげは、これまで多くの番組で取り上げられてきました。</p>
+      <ul class="media-list">
+        <li><small>TBSテレビ</small><b>ジョブチューン</b></li>
+        <li><small>テレビ東京</small><b>主治医が見つかる診療所</b></li>
+        <li><small>日本テレビ</small><b>満天☆青空レストラン</b></li>
+        <li><small>BSフジ</small><b>歴史の新常識</b></li>
+        <li><small>TBSテレビ</small><b>THE TIME,</b></li>
+        <li><small>TBSテレビ</small><b>Nスタ</b></li>
+      </ul>
+      <p class="note" style="margin-top:12px">※富士ヶ嶺きくらげ（原料）としての紹介です。番組名の掲載可否は確認中です。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= VOICES ======================= -->
+<section class="section voices">
+  <div class="container">
+    <div class="center">
+      <p class="eyebrow-en">Voices</p>
+      <h2 class="sec-title">毎朝つづけている人の声</h2>
+      <p class="sec-lead">ヒト試験のモニターの方などから、実際の声をいただき次第差し替えます。</p>
+    </div>
+    <div class="voices-grid">
+      <figure class="voice">
+        <span class="ph">掲載イメージ</span>
+        <span class="scene-tag">味噌汁派</span>
+        <blockquote>朝の手間が何も増えないのがいい。気づけば、味噌汁に入れるのが毎朝の習慣になっていました。</blockquote>
+        <figcaption class="who"><span class="av">◯</span>◯代・◯性（モニター）</figcaption>
+      </figure>
+      <figure class="voice">
+        <span class="ph">掲載イメージ</span>
+        <span class="scene-tag">ヨーグルト派</span>
+        <blockquote>ヨーグルトに混ぜています。個包装なので、出張先にも持っていけて続けやすいです。</blockquote>
+        <figcaption class="who"><span class="av">◯</span>◯代・◯性（モニター）</figcaption>
+      </figure>
+      <figure class="voice">
+        <span class="ph">掲載イメージ</span>
+        <span class="scene-tag">お茶派</span>
+        <blockquote>サプリは続かなかったけれど、これは“食事”だから無理なく続いています。</blockquote>
+        <figcaption class="who"><span class="av">◯</span>◯代・◯性（モニター）</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= PLANS ======================= -->
+<section class="section plans" id="plans">
+  <div class="container">
+    <div class="center">
+      <p class="eyebrow-en">Shop</p>
+      <h2 class="sec-title">続けやすい、<br class="sp">定期便がおすすめです。</h2>
+      <p class="sec-lead">毎朝の習慣は、切らさないことがいちばん。定期便なら毎回おトクに、ちょうどいいタイミングでお届けします。</p>
+    </div>
+
+    <div class="plan-switch" role="tablist" aria-label="購入方法">
+      <button role="tab" aria-selected="true" data-type="sub">定期便 <span class="off">15%OFF</span></button>
+      <button role="tab" aria-selected="false" data-type="once">今回のみ購入</button>
+    </div>
+
+    <div class="product">
+      <div class="product-visual">
+        <div class="pv-stack"><div class="pv-s"><img src="assets/fujigane-gel-package.png" alt=""></div><div class="pv-s"><img src="assets/fujigane-gel-package.png" alt="富士ヶ嶺 ジェルタイプの個包装"></div><div class="pv-s"><img src="assets/fujigane-gel-package.png" alt=""></div></div>
+        <div class="pv-count"><div><b>30</b><small>包入り</small></div></div>
+      </div>
+      <div class="product-body">
+        <h3 class="product-name">富士ヶ嶺 ジェルタイプ<br>30包入り（約1ヶ月分）</h3>
+        <p class="product-meta">1包 約30g × 30包 ／ 原材料：きくらげ（山梨県産）ほか<span class="tbd">仮</span></p>
+        <div class="price" id="priceBox"></div>
+        <p class="ship" id="shipText"></p>
+
+        <div class="field" id="intervalField">
+          <span class="field-label">お届け間隔</span>
+          <div class="seg" role="radiogroup" aria-label="お届け間隔">
+            <label><input type="radio" id="interval-1" name="interval" value="1" checked><span>毎月</span></label>
+            <label><input type="radio" id="interval-2" name="interval" value="2"><span>2ヶ月ごと</span></label>
+            <label><input type="radio" id="interval-3" name="interval" value="3"><span>3ヶ月ごと</span></label>
+          </div>
+        </div>
+
+        <div class="field">
+          <span class="field-label">数量（箱）</span>
+          <div class="qty"><button type="button" data-q="-1" aria-label="1箱減らす">−</button><output id="qty">1</output><button type="button" data-q="1" aria-label="1箱増やす">＋</button></div>
+        </div>
+
+        <div class="buy-row"><button class="btn btn-primary btn-block" id="addBtn" type="button">カートに入れる</button></div>
+
+        <ul class="benefits" id="benefits"></ul>
+      </div>
+    </div>
+
+    <div class="trial" id="trial">
+      <div class="tl">
+        <span class="lbl">はじめての方へ</span>
+        <h3>お試し7包セット</h3>
+        <p>まずは1週間、朝の一包を体験。送料無料・お一人様1回限り<span class="tbd">仮</span></p>
+      </div>
+      <div class="tp">¥1,980<small>（税込）</small></div>
+      <button class="btn btn-ghost" id="trialBtn" type="button">お試しをカートに入れる</button>
+    </div>
+
+    <p class="note center">※表示価格・送料・特典はすべて仮のものです。実際の購入・決済はできません（UIイメージ）。</p>
+  </div>
+</section>
+
+<!-- ======================= FAQ ======================= -->
+<section class="section faq" id="faq">
+  <div class="container narrow">
+    <div class="center">
+      <p class="eyebrow-en">FAQ</p>
+      <h2 class="sec-title">よくあるご質問</h2>
+    </div>
+    <div class="faq-list">
+      <details open>
+        <summary>どんな味ですか？</summary>
+        <div class="a">クエン酸による、梅のようなほんのりとした酸味があります。1包は約30gと少なめなので、味噌汁やお茶の味を大きく変えずにお召し上がりいただけます。</div>
+      </details>
+      <details>
+        <summary>1日にどれくらい食べればいいですか？</summary>
+        <div class="a">1日1包を目安にお召し上がりください。朝食の最初のひと口にとるのがおすすめです。<span class="tbd">要確認</span></div>
+      </details>
+      <details>
+        <summary>熱い味噌汁に入れても大丈夫ですか？</summary>
+        <div class="a">はい、温かい汁物にもよくなじみます。沸騰中の鍋ではなく、お椀によそってから混ぜてください。<span class="tbd">要確認</span></div>
+      </details>
+      <details>
+        <summary>保存方法と賞味期限を教えてください。</summary>
+        <div class="a">直射日光・高温多湿を避けて常温で保存してください。賞味期限は、製造日から3ヶ月以上を予定しています。<span class="tbd">要確認</span></div>
+      </details>
+      <details>
+        <summary>子どもや高齢の家族も食べられますか？</summary>
+        <div class="a">食品ですので、年齢を問わずお召し上がりいただけます。ビタミンDを含むサプリメントと併用される方や、通院・服薬中の方は、念のため医師にご相談ください。</div>
+      </details>
+      <details>
+        <summary>定期便のスキップや解約はできますか？</summary>
+        <div class="a">回数の縛りはありません。次回お届け予定日の7日前までに、マイページまたはお電話でスキップ・お届け日変更・解約のお手続きができます。<span class="tbd">仮</span></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= FINAL CTA ======================= -->
+<section class="section final">
+  <div class="sunbig" aria-hidden="true"></div>
+  <div class="container inner">
+    <h2>明日の朝から、<br>一包はじめませんか。</h2>
+    <p>富士山のきくらげを、いつもの一杯に。</p>
+    <div class="btns">
+      <a class="btn btn-primary" href="#plans">定期便ではじめる <span class="arrow">→</span></a>
+      <a class="btn btn-ghost" href="#trial">まずは7包お試し</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="#top" style="margin-bottom:14px"><span class="brand-sun" aria-hidden="true"></span><span class="brand-text"><span class="brand-sub" style="color:#97A19F">最高級きくらげ</span><span class="brand-name">富士ヶ嶺<span class="bn-type">ジェルタイプ</span></span></span></a>
+        <p>株式会社富士山ファーム＆ガーデン<br>〒401-0338 山梨県南都留郡富士河口湖町富士ヶ嶺295</p>
+      </div>
+      <div>
+        <h4>ご利用案内</h4>
+        <ul>
+          <li><a href="#">特定商取引法に基づく表記</a></li>
+          <li><a href="#">定期便のご利用規約</a></li>
+          <li><a href="#">プライバシーポリシー</a></li>
+          <li><a href="#">お問い合わせ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>富士山ファーム＆ガーデン</h4>
+        <ul>
+          <li><a href="https://fujisanfarm.co.jp/" target="_blank" rel="noopener">公式サイト</a></li>
+          <li><a href="https://fujisanfarm.stores.jp/" target="_blank" rel="noopener">乾燥きくらげ・パウダーのオンラインストア</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="disclaimer">※本品は食品です。疾病の診断・治療・予防を目的としたものではありません。<br>※本ページはUIイメージ（デモ）です。掲載内容・価格は確定前のものを含みます。</p>
+  </div>
+</footer>
+
+<!-- mobile sticky cta -->
+<div class="sticky-cta" id="stickyCta">
+  <div class="sc-price"><small>定期便 15%OFF</small><b>¥5,508<span>／30包</span></b></div>
+  <a class="btn btn-primary" href="#plans">定期便ではじめる</a>
+</div>
+
+<!-- cart drawer -->
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="cart" aria-hidden="true" aria-label="カート">
+  <div class="drawer-head">
+    <h2>カート</h2>
+    <button class="icon-btn" id="cartClose" aria-label="カートを閉じる"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <div class="drawer-body" id="cartBody"></div>
+  <div class="drawer-foot" id="cartFoot"></div>
+</aside>
+
+<!-- checkout modal -->
+<div class="modal" id="checkout" role="dialog" aria-modal="true" aria-labelledby="coTitle">
+  <div class="modal-card" id="coCard"></div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+  const yen = n => '¥' + n.toLocaleString('ja-JP');
+  const $ = s => document.querySelector(s);
+  const $$ = s => Array.from(document.querySelectorAll(s));
+
+  /* ---------- QR arrival banner ---------- */
+  const params = new URLSearchParams(location.search);
+  if (params.has('qr') || params.get('utm_medium') === 'qr' || location.hash === '#qr') {
+    const a = $('#announce');
+    a.classList.add('is-qr');
+    a.innerHTML = 'QRコードからお越しの方限定　<strong>初回のお届け 20%OFF</strong><span class="tbd">仮</span>';
+  }
+
+  /* ---------- header shadow ---------- */
+  const header = $('#header');
+  const onScroll = () => header.classList.toggle('scrolled', scrollY > 8);
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  /* ---------- plan selector ---------- */
+  const BASE = 6480, SUB = Math.round(BASE * 0.85), TRIAL = 1980, SHIP = 660;
+  const INTERVALS = { 1: '毎月', 2: '2ヶ月ごと', 3: '3ヶ月ごと' };
+  const plan = { type: 'sub', interval: '1', qty: 1 };
+  const check = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5B7A45" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg>';
+
+  function renderPlan() {
+    const sub = plan.type === 'sub';
+    $$('.plan-switch button').forEach(b => b.setAttribute('aria-selected', String(b.dataset.type === plan.type)));
+    $('#intervalField').style.display = sub ? '' : 'none';
+    const unit = sub ? SUB : BASE;
+    $('#priceBox').innerHTML = sub
+      ? `<span class="was">${yen(BASE)}</span><span class="now">${yen(SUB)}<small>（税込）</small></span><span class="per">1包あたり約${Math.round(SUB / 30)}円</span>`
+      : `<span class="now" style="color:var(--ink)">${yen(BASE)}<small>（税込）</small></span><span class="per">1包あたり${Math.round(BASE / 30)}円</span>`;
+    $('#shipText').innerHTML = sub ? '送料無料 ／ 2回目以降もずっと15%OFF<span class="tbd">仮</span>' : `送料 ${yen(SHIP)}（全国一律）<span class="tbd">仮</span>`;
+    $('#qty').textContent = plan.qty;
+    $('#addBtn').textContent = sub ? `定期便をカートに入れる（${yen(unit * plan.qty)}）` : `カートに入れる（${yen(unit * plan.qty)}）`;
+    $('#benefits').innerHTML = (sub
+      ? ['毎回15%OFF・送料無料', '回数の縛りなし。いつでもスキップ・解約OK', 'お届け日の変更はマイページからかんたん', '次回お届けの◯日前にメールでお知らせ']
+      : ['まずは1箱から試したい方に', '定期便への切り替えもいつでもOK']
+    ).map(t => `<li>${check}<span>${t}</span></li>`).join('');
+  }
+  $$('.plan-switch button').forEach(b => b.addEventListener('click', () => { plan.type = b.dataset.type; renderPlan(); }));
+  $$('input[name="interval"]').forEach(r => r.addEventListener('change', () => { plan.interval = r.value; }));
+  $$('[data-q]').forEach(b => b.addEventListener('click', () => {
+    plan.qty = Math.min(5, Math.max(1, plan.qty + Number(b.dataset.q))); renderPlan();
+  }));
+  renderPlan();
+
+  /* ---------- cart ---------- */
+  const cart = [];
+  function addItem(item) {
+    const found = cart.find(c => c.key === item.key);
+    if (found) found.qty = item.kind === 'trial' ? 1 : Math.min(5, found.qty + item.qty);
+    else cart.push(item);
+    renderCart(); toast('カートに追加しました'); openCart();
+  }
+  $('#addBtn').addEventListener('click', () => {
+    const sub = plan.type === 'sub';
+    addItem({
+      key: sub ? 'sub-' + plan.interval : 'once', kind: sub ? 'sub' : 'once',
+      name: '富士ヶ嶺 ジェルタイプ 30包入り', interval: sub ? plan.interval : null,
+      qty: plan.qty, unit: sub ? SUB : BASE
+    });
+  });
+  $('#trialBtn').addEventListener('click', () => addItem({ key: 'trial', kind: 'trial', name: 'お試し7包セット', qty: 1, unit: TRIAL }));
+
+  const totals = () => {
+    const subtotal = cart.reduce((s, c) => s + c.unit * c.qty, 0);
+    const shipping = cart.some(c => c.kind === 'once') ? SHIP : 0;
+    return { subtotal, shipping, total: subtotal + shipping };
+  };
+  const typeLabel = c => c.kind === 'sub' ? `定期便・${INTERVALS[c.interval]}` : c.kind === 'trial' ? 'お試し（初回限定）' : '今回のみ';
+
+  function renderCart() {
+    const n = cart.reduce((s, c) => s + c.qty, 0);
+    const cc = $('#cartCount'); cc.textContent = n; cc.classList.toggle('has', n > 0);
+    const body = $('#cartBody'), foot = $('#cartFoot');
+    if (!cart.length) {
+      body.innerHTML = '<div class="empty">カートは空です<br><a class="btn btn-ghost btn-sm" href="#plans" data-close>商品を見る</a></div>';
+      foot.innerHTML = ''; return;
+    }
+    body.innerHTML = cart.map((c, i) => `
+      <div class="line-item">
+        <div class="li-thumb"><img src="assets/fujigane-gel-package.png" alt=""></div>
+        <div>
+          <div class="li-name">${c.name}</div>
+          <span class="li-type ${c.kind === 'sub' ? 'sub' : ''}">${typeLabel(c)}</span>
+          <div class="li-row">
+            ${c.kind === 'trial' ? '<span style="font-size:13px;color:var(--muted)">数量 1</span>' :
+              `<div class="qty"><button type="button" data-ci="${i}" data-d="-1" aria-label="減らす">−</button><output>${c.qty}</output><button type="button" data-ci="${i}" data-d="1" aria-label="増やす">＋</button></div>`}
+            <span class="li-price">${yen(c.unit * c.qty)}</span>
+          </div>
+          <button class="li-remove" type="button" data-rm="${i}">削除</button>
+        </div>
+      </div>`).join('');
+    const t = totals();
+    foot.innerHTML = `
+      <div class="sum-row"><span>小計</span><span>${yen(t.subtotal)}</span></div>
+      <div class="sum-row"><span>送料</span><span>${t.shipping ? yen(t.shipping) : '無料'}</span></div>
+      <div class="sum-row total"><span>合計（税込）</span><b>${yen(t.total)}</b></div>
+      <button class="btn btn-primary btn-block" id="toCheckout" type="button">ご購入手続きへ</button>
+      <p class="note">※デモのため、実際の決済は行われません</p>`;
+    $('#toCheckout').addEventListener('click', openCheckout);
+  }
+  $('#cartBody').addEventListener('click', e => {
+    const d = e.target.closest('[data-d]'), rm = e.target.closest('[data-rm]');
+    if (d) { const c = cart[d.dataset.ci]; c.qty = Math.min(5, Math.max(1, c.qty + Number(d.dataset.d))); renderCart(); }
+    if (rm) { cart.splice(Number(rm.dataset.rm), 1); renderCart(); }
+    if (e.target.closest('[data-close]')) closeCart();
+  });
+  renderCart();
+
+  const drawer = $('#cart'), scrim = $('#scrim');
+  function openCart() { drawer.classList.add('open'); drawer.setAttribute('aria-hidden', 'false'); scrim.classList.add('show'); document.body.classList.add('no-scroll'); }
+  function closeCart() { drawer.classList.remove('open'); drawer.setAttribute('aria-hidden', 'true'); if (!modal.classList.contains('open')) { scrim.classList.remove('show'); document.body.classList.remove('no-scroll'); } }
+  $('#cartBtn').addEventListener('click', openCart);
+  $('#cartClose').addEventListener('click', closeCart);
+  scrim.addEventListener('click', () => { closeCheckout(); closeCart(); });
+
+  /* ---------- checkout (demo) ---------- */
+  const modal = $('#checkout'), card = $('#coCard');
+  function nextDate(daysAhead) {
+    const d = new Date(); d.setDate(d.getDate() + daysAhead);
+    return `${d.getMonth() + 1}月${d.getDate()}日`;
+  }
+  function openCheckout() {
+    const t = totals(), subs = cart.filter(c => c.kind === 'sub');
+    card.innerHTML = `
+      <div class="modal-head">
+        <div><span class="demo-pill">DEMO</span><h2 id="coTitle">ご注文内容の確認</h2></div>
+        <button class="icon-btn" type="button" data-co-close aria-label="閉じる"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      </div>
+      <div class="modal-body">
+        <div class="steps-bar"><span>お届け先</span><span>お支払い</span><span class="on">確認</span></div>
+        <table class="confirm-table">
+          ${cart.map(c => `<tr><th>${c.name}<br><small>${typeLabel(c)}</small></th><td>${c.qty}点　${yen(c.unit * c.qty)}</td></tr>`).join('')}
+          <tr><th>送料</th><td>${t.shipping ? yen(t.shipping) : '無料'}</td></tr>
+          <tr><th>今回のお支払い</th><td><b style="font-size:18px">${yen(t.total)}</b>（税込）</td></tr>
+          <tr><th>お届け先</th><td>山梨県◯◯市◯◯ 1-2-3<br>富士 太郎 様（サンプル）</td></tr>
+          <tr><th>お支払い方法</th><td>クレジットカード（サンプル）</td></tr>
+          <tr><th>初回お届け予定</th><td>${nextDate(4)}ごろ</td></tr>
+        </table>
+        ${subs.length ? `
+        <div class="terms">
+          <h3>定期便のご契約内容</h3>
+          <dl>
+            <dt>お届け周期</dt><dd>${subs.map(s => INTERVALS[s.interval]).join('／')}</dd>
+            <dt>2回目以降</dt><dd>${subs.map(s => yen(s.unit * s.qty)).join('／')}（税込・送料無料）を各回お届け時に決済</dd>
+            <dt>契約期間</dt><dd>回数の縛りなし（解約のお申し出まで継続）</dd>
+            <dt>解約・変更</dt><dd>次回お届け予定日の7日前までにマイページ・お電話で</dd>
+          </dl>
+        </div>` : ''}
+        <p class="note" style="margin-top:14px">※定期便の条件は、特定商取引法にもとづき最終確認画面で明示する想定です（内容は仮）。</p>
+        <div class="modal-actions">
+          <button class="btn btn-ghost" type="button" data-co-close>カートに戻る</button>
+          <button class="btn btn-primary" type="button" id="placeOrder">注文を確定する</button>
+        </div>
+      </div>`;
+    closeCart(); modal.classList.add('open'); scrim.classList.add('show'); document.body.classList.add('no-scroll');
+    $('#placeOrder').addEventListener('click', () => {
+      cart.length = 0; renderCart();
+      card.innerHTML = `
+        <div class="modal-body">
+          <div class="thanks">
+            <div class="ok"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#5B7A45" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></div>
+            <span class="demo-pill">DEMO</span>
+            <h3>ご注文ありがとうございました</h3>
+            <p>明日の朝から、まず一包。<br>※これはUIイメージです。実際の注文・決済は行われていません。</p>
+          </div>
+          <div class="modal-actions"><button class="btn btn-primary" type="button" data-co-close>トップに戻る</button></div>
+        </div>`;
+    });
+  }
+  function closeCheckout() { modal.classList.remove('open'); if (!drawer.classList.contains('open')) { scrim.classList.remove('show'); document.body.classList.remove('no-scroll'); } }
+  modal.addEventListener('click', e => { if (e.target === modal || e.target.closest('[data-co-close]')) closeCheckout(); });
+  addEventListener('keydown', e => { if (e.key === 'Escape') { closeCheckout(); closeCart(); } });
+
+  /* ---------- toast ---------- */
+  let tt;
+  function toast(msg) {
+    const t = $('#toast');
+    t.innerHTML = check.replace('#5B7A45', '#fff') + msg; t.classList.add('show');
+    clearTimeout(tt); tt = setTimeout(() => t.classList.remove('show'), 1800);
+  }
+
+  /* ---------- sticky cta (mobile) ---------- */
+  const sticky = $('#stickyCta');
+  const seen = { hero: true, plans: false };
+  const stickyIO = new IntersectionObserver(es => {
+    es.forEach(e => { seen[e.target.id === 'plans' ? 'plans' : 'hero'] = e.isIntersecting; });
+    sticky.classList.toggle('show', !seen.hero && !seen.plans);
+  }, { threshold: 0 });
+  stickyIO.observe($('.hero-cta'));
+  stickyIO.observe($('#plans'));
+})();
+</script>
+
+</body>
+</html>
